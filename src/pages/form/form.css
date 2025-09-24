@@ -1,0 +1,19 @@
+.form-Container{
+    width: 100%;
+    min-height: 100vh;
+    height: 100%;
+    background-image: url("https://flomaster.top/o/uploads/posts/2024-02/1708626505_flomaster-top-p-sinii-fon-abstraktsiya-krasivo-narisovanni-2.jpg");
+    background-size: cover;
+}
+.Form-Box{
+    background-color: rgba(255, 255, 255, 0.459);
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    box-shadow: 5px 5px 0.85rem rgb(56, 55, 55);
+}
+.title{
+    font-weight: 820;
+    color: transparent;
+    -webkit-backface-visibility: clip;
+}
